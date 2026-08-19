@@ -1,22 +1,7 @@
 name: Deploy to GitHub Pages
 
 on:
-  push:
-    branches:
-      - main
-    paths:
-      - '*/agent-harness/**'
-      - 'registry.json'
-      - 'public_registry.json'
-      - 'matrix_registry.json'
-      - 'cli-hub/**'
-      - 'cli-hub-matrix/**'
-      - 'docs/hub/**'
-      - '.github/workflows/deploy-pages.yml'
-      - '.github/scripts/update_registry_dates.py'
-      - '.github/scripts/generate_meta_skill.py'
   workflow_dispatch:
-
 permissions:
   contents: read
   pages: write
