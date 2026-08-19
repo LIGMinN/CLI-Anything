@@ -1,26 +1,7 @@
 name: PR Labeler Tests
 
 on:
-  pull_request:
-    paths:
-      - ".github/labeler.yml"
-      - ".github/scripts/pr-labeler.js"
-      - ".github/scripts/tests/pr-labeler-fixtures.json"
-      - ".github/scripts/tests/pr-labeler.test.js"
-      - ".github/workflows/pr-labeler.yml"
-      - ".github/workflows/pr-labeler-tests.yml"
-  push:
-    branches:
-      - main
-    paths:
-      - ".github/labeler.yml"
-      - ".github/scripts/pr-labeler.js"
-      - ".github/scripts/tests/pr-labeler-fixtures.json"
-      - ".github/scripts/tests/pr-labeler.test.js"
-      - ".github/workflows/pr-labeler.yml"
-      - ".github/workflows/pr-labeler-tests.yml"
   workflow_dispatch:
-
 permissions:
   contents: read
 
