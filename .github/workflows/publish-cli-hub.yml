@@ -1,13 +1,7 @@
 name: Publish cli-anything-hub to PyPI
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - "cli-hub/**"
-      - "!cli-hub/tests/**"
-      - "!cli-hub/README.md"
-
+  workflow_dispatch:
 jobs:
   publish:
     runs-on: ubuntu-latest
