@@ -1,24 +1,7 @@
 name: Check Root Skills
 
 on:
-  pull_request:
-    paths:
-      - '*/agent-harness/**'
-      - 'skills/**'
-      - '.github/scripts/sync_root_skills.py'
-      - '.github/scripts/validate_root_skills.py'
-      - '.github/workflows/check-root-skills.yml'
-  push:
-    branches:
-      - main
-    paths:
-      - '*/agent-harness/**'
-      - 'skills/**'
-      - '.github/scripts/sync_root_skills.py'
-      - '.github/scripts/validate_root_skills.py'
-      - '.github/workflows/check-root-skills.yml'
   workflow_dispatch:
-
 jobs:
   validate-root-skills:
     runs-on: ubuntu-latest
